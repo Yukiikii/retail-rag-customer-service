@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB 向量库 (二进制文件，不提交)
+chroma_db/
+
+# 环境变量 (含 API Key)
+.env
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# macOS
+.DS_Store
